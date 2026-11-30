@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Insígnia 01: Engenharia do Pipeline">
+  <defs>
+    <radialGradient id="g" cx="85%" cy="0%" r="80%"><stop offset="0" stop-color="#a98bff" stop-opacity="0.22"/><stop offset="1" stop-color="#a98bff" stop-opacity="0"/></radialGradient>
+    <pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#1a1d25" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="#13161d" stroke="#262a35"/>
+  <rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="url(#p)"/>
+  <rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="url(#g)"/>
+  <text x="24" y="38" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#a98bff" letter-spacing="1">// INSÍGNIA 01</text>
+  <text x="24" y="76" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#f2f3f7">Engenharia do Pipeline</text>
+  <text x="24" y="104" font-family="'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9aa0ad">Trilha 01 · Fundamentos</text>
+  <text x="24" y="130" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#6b7180">✓ conquistada em 2026-11-25</text>
+  <circle cx="356" cy="44" r="20" fill="none" stroke="#a98bff" stroke-width="1.5"/>
+  <text x="356" y="50" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#e6ddff">01</text>
+</svg>

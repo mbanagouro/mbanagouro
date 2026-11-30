@@ -49,12 +49,12 @@ Arquitetura, performance, segurança, APIs, monolitos bem feitos e desenvolvimen
 
 Também faço as trilhas do meu próprio app. Progresso em [app.aspnetpro.com.br/u/mbanagouro](https://app.aspnetpro.com.br/u/mbanagouro):
 
-| # | Insígnia | Trilha | Data |
-|---|---|---|---|
-| 01 | ✓ Engenharia do Pipeline | Fundamentos | 2026-11-25 |
-| 02 | ✓ Arquitetura de APIs | Construindo APIs | 2026-11-28 |
+<p>
+  <a href="https://app.aspnetpro.com.br/u/mbanagouro"><img src="./assets/insignia-01.svg" alt="Insígnia 01: Engenharia do Pipeline" width="49%"/></a>
+  <a href="https://app.aspnetpro.com.br/u/mbanagouro"><img src="./assets/insignia-02.svg" alt="Insígnia 02: Arquitetura de APIs" width="49%"/></a>
+</p>
 
-`>_ 790 pontos · 20 de 61 lições`
+`>_ 790 pontos · 20 de 61 lições` · [faça a trilha 01 grátis](https://app.aspnetpro.com.br)
 
 ---
 
